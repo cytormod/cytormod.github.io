@@ -1,0 +1,3 @@
+import './globals.css';
+export const metadata = { title: 'Sahil Gopani | The Arcane Atlas', description: 'Software developer and MSc Artificial Intelligence student exploring applied AI, LLM engineering, and security.', metadataBase: new URL('https://cytormod.github.io'), alternates: { canonical: '/' }, openGraph: {title:'Sahil Gopani | The Arcane Atlas', description:'Explore my applied AI projects, professional journey and learning journal.', url:'/', images:['/assets/enchanted-wilds.webp']} };
+export default function RootLayout({children}) { return <html lang="en"><body>{children}</body></html>; }

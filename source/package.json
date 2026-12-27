@@ -1,0 +1,1 @@
+{"name":"arcane-atlas-single-page","version":"3.0.0","private":true,"scripts":{"build":"next build","start":"next start","dev:next":"next dev"},"dependencies":{"next":"16.5.3","react":"19.2.3","react-dom":"19.2.3"}}
